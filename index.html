@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Погодження кампаній Google Ad Grants - БО «ПОРУЧ З КОЖНИМ»</title>
+<style>
+:root{--ink:#10202b;--ink2:#3d4b57;--muted:#6b7783;--line:#dde3e8;--soft:#f4f7f9;--blue:#1f5eff;--yellow:#ffd23f;--paper:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:72px}
+@media (max-width:820px){section[id]{scroll-margin-top:118px}}
+body{margin:0;background:var(--soft);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.hero{background:var(--ink);color:#fff;padding:52px 0 40px}
+.kicker{margin:0 0 10px;color:var(--yellow);font-weight:600;font-size:.82rem}
+.hero h1{margin:0 0 14px;font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.15;letter-spacing:-.02em}
+.lead{margin:0;max-width:760px;color:#c9d3db;font-size:1.05rem}
+.meta{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px}
+.meta span{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 12px;font-size:.85rem;color:#e8eef3}
+.toc{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.toc .wrap{display:flex;gap:14px;overflow-x:auto;padding-top:12px;padding-bottom:12px;white-space:nowrap}
+.toc a{color:var(--ink2);font-size:.88rem;font-weight:600}
+main{padding:34px 0 60px}
+section.block{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 26px 22px;margin:0 0 22px}
+h2{margin:0 0 6px;font-size:1.45rem;letter-spacing:-.01em}
+.sub{margin:0 0 20px;color:var(--muted);font-size:.94rem}
+.table-wrap{width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+.landing a,.geo,.copy-list li span{overflow-wrap:anywhere;word-break:break-word}
+@media (max-width:820px){
+  .toc .wrap{flex-wrap:wrap;white-space:normal;overflow-x:visible;gap:6px 14px}
+  .toc a{font-size:.84rem;min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;padding:0 2px;box-sizing:border-box}
+  .links a,.landing a{display:inline-block;min-height:44px;min-width:44px;padding:11px 0;box-sizing:border-box}
+  .check input{width:44px;height:44px;flex:0 0 44px}
+  .table-wrap{overflow:visible}
+  .data-table{min-width:0;width:100%}
+  .data-table thead{display:none}
+  .data-table tbody{display:block}
+  .data-table tr{display:block;border:1px solid var(--line);border-radius:10px;margin:0 0 10px;padding:10px 12px;background:#fff}
+  .data-table td{display:flex;justify-content:space-between;gap:14px;border:0;padding:6px 0;text-align:right}
+  .data-table td::before{content:attr(data-label);color:var(--muted);font-size:.78rem;font-weight:600;text-align:left;flex:0 0 auto}
+}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.82rem}
+tr:last-child td{border-bottom:0}
+.campaign{border:1px solid var(--line);border-radius:14px;padding:22px;margin:0 0 18px;background:#fbfcfd}
+.camp-head{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;flex-wrap:wrap}
+.camp-head h3{margin:6px 0 0;font-size:1.2rem}
+.badge{display:inline-block;background:var(--ink);color:#fff;border-radius:6px;padding:3px 8px;font-size:.75rem;font-weight:700;letter-spacing:.06em}
+.camp-facts{display:flex;gap:18px;flex-wrap:wrap}
+.camp-facts div{display:flex;flex-direction:column;font-size:.78rem;color:var(--muted)}
+.camp-facts strong{color:var(--ink);font-size:.95rem}
+.geo,.landing{margin:12px 0;color:var(--ink2);font-size:.92rem}
+.geo span,.landing span{color:var(--muted)}
+.adgroup{border:1px solid var(--line);border-radius:10px;background:#fff;margin:12px 0;padding:0 16px}
+.adgroup summary{cursor:pointer;padding:14px 0;display:flex;justify-content:space-between;gap:12px;align-items:center;list-style:none}
+.adgroup summary::-webkit-details-marker{display:none}
+.adgroup summary strong{font-size:1rem}
+.summary-meta{color:var(--muted);font-size:.8rem;white-space:nowrap}
+.copy-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;padding-bottom:16px}
+h4{margin:14px 0 8px;font-size:.86rem;font-weight:600;color:var(--muted)}
+ul{margin:0;padding-left:18px}
+.copy-list{list-style:none;padding:0;margin:0}
+.copy-list li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding:6px 0;font-size:.92rem}
+.copy-list em{color:var(--muted);font-style:normal;font-size:.76rem;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:5px 10px;font-size:.82rem;color:var(--ink2)}
+.chip.neg{background:#fff4f4;border-color:#f3c7c7;color:#8a2b2b}
+.extras{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:18px;margin-top:10px;border-top:1px solid var(--line);padding-top:6px}
+.links{margin:0;padding-left:18px;font-size:.9rem}
+.callout{border-left:4px solid var(--blue);background:var(--soft);padding:14px 16px;border-radius:8px;margin:16px 0;font-size:.93rem;color:var(--ink2)}
+.callout.warn{border-color:#c47f00;background:#fff8e6}
+.pstats{display:flex;flex-wrap:wrap;gap:16px;margin:0 0 10px;font-size:.88rem;color:var(--ink2)}
+.pstats b{color:var(--ink)}
+.pbar{height:10px;border-radius:999px;background:#e7edf2;overflow:hidden;margin:0 0 20px}
+.pbar i{display:block;height:100%;background:#1a7f4b;border-radius:999px}
+.pgroup{margin:0 0 18px}
+.pgroup h4{margin:0 0 8px}
+.progress{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.pitem{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fff}
+.pitem .icon{flex:0 0 22px;width:22px;height:22px;margin-top:1px}
+.pitem .icon svg{width:22px;height:22px;display:block}
+.pitem.done .icon{color:#1a7f4b}
+.pitem.doing .icon{color:#b57600}
+.pitem.wait .icon{color:#8d98a4}
+.pitem .txt{flex:1 1 auto;min-width:0}
+.pitem .txt strong{display:block;font-size:.95rem;color:var(--ink);line-height:1.35}
+.pitem .txt span{display:block;color:var(--muted);font-size:.86rem;margin-top:3px;overflow-wrap:anywhere}
+.pitem em{font-style:normal;font-size:.76rem;color:var(--muted);white-space:nowrap;flex:0 0 auto;padding-top:2px}
+.checklist{display:grid;gap:8px;margin:16px 0}
+.check{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:9px;padding:11px 13px;background:#fff;cursor:pointer}
+.check input{margin:3px 0 0;width:18px;height:18px;accent-color:var(--blue);flex:0 0 auto}
+.check span{font-size:.93rem;color:var(--ink2)}
+.check strong{color:var(--ink)}
+textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:9px;padding:12px;font:inherit;resize:vertical}
+.decision{border:1px solid var(--line);border-radius:9px;padding:14px;margin:14px 0;background:#fff}
+.radio{display:flex;gap:9px;align-items:center;margin:8px 0;font-size:.93rem;color:var(--ink2);cursor:pointer}
+.radio input{width:18px;height:18px;accent-color:var(--blue)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+button{font:inherit;border-radius:9px;padding:11px 18px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;font-weight:600}
+button.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+button.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+.note{color:var(--muted);font-size:.84rem;margin-top:10px}
+footer{padding:26px 0 40px;color:var(--muted);font-size:.85rem}
+@media (max-width:820px){.copy-grid{grid-template-columns:1fr}.extras{grid-template-columns:1fr}.camp-facts{gap:12px}}
+@media print{.toc,.actions,button{display:none}body{background:#fff}section.block,.campaign{break-inside:avoid}}
+@media (max-width:820px){
+  .pitem{display:grid;grid-template-columns:22px minmax(0,1fr);column-gap:12px;row-gap:3px;align-items:start}
+  .pitem .icon{grid-column:1;grid-row:1}
+  .pitem .txt{grid-column:2;grid-row:1}
+  .pitem em{grid-column:2;grid-row:2;text-align:left;padding:0;white-space:normal}
+  .check{min-height:48px;padding:12px 13px;align-items:center}
+  .radio{min-height:48px;padding:6px 4px}
+  .check input[type=checkbox], .radio input[type=radio]{width:20px;height:20px;flex:0 0 20px;margin:0}
+  .adgroup summary{flex-wrap:wrap;gap:4px 12px}
+  .summary-meta{white-space:normal;text-align:left;width:100%}
+}
+</style>
+<style>
+/* SDEV credit badge. Default variant is for dark footers; add --on-light for light ones. */
+.sdev-credit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 16px;
+  white-space: nowrap;
+}
+
+.sdev-glass-badge {
+  --sdev-fg: #f8fafc;
+  --sdev-bg: rgba(255, 255, 255, 0.04);
+  --sdev-border: rgba(255, 255, 255, 0.12);
+  --sdev-label: rgba(255, 255, 255, 0.48);
+  --sdev-arrow: rgba(96, 165, 250, 0.85);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 14px;
+  min-height: 30px;
+  border: 1px solid var(--sdev-border);
+  border-radius: 9999px;
+  background: var(--sdev-bg);
+  color: var(--sdev-fg);
+  font-size: 12px;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  -webkit-backdrop-filter: blur(28px) saturate(210%) contrast(108%);
+  backdrop-filter: blur(28px) saturate(210%) contrast(108%);
+  box-shadow:
+    inset 0 1px 1.2px rgba(255, 255, 255, 0.35),
+    inset 0 -1.2px 1.8px rgba(0, 0, 0, 0.45),
+    0 8px 24px -4px rgba(0, 0, 0, 0.4);
+  transition: background 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sdev-glass-badge:hover {
+  background: rgba(30, 58, 138, 0.4);
+  border-color: rgba(96, 165, 250, 0.55);
+  transform: translateY(-1.5px);
+  box-shadow:
+    inset 0 1px 1.5px rgba(255, 255, 255, 0.55),
+    inset 0 -1px 2px rgba(0, 0, 0, 0.5),
+    0 10px 28px -4px rgba(37, 99, 235, 0.35);
+}
+
+.sdev-glass-badge:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 3px;
+}
+
+.sdev-glass-badge__logo {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  object-fit: contain;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.4));
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.sdev-glass-badge:hover .sdev-glass-badge__logo {
+  transform: rotate(12deg) scale(1.12);
+}
+
+.sdev-glass-badge__label {
+  color: var(--sdev-label);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  transition: color 0.2s;
+}
+
+.sdev-glass-badge:hover .sdev-glass-badge__label {
+  color: var(--sdev-fg);
+}
+
+.sdev-glass-badge__name {
+  color: var(--sdev-fg);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.sdev-glass-badge__arrow {
+  color: var(--sdev-arrow);
+  font-size: 11px;
+  font-weight: 700;
+  transition: transform 0.22s, color 0.22s;
+}
+
+.sdev-glass-badge:hover .sdev-glass-badge__arrow {
+  color: #60a5fa;
+  transform: translate(1.5px, -1.5px);
+}
+
+/* Light footer variant. */
+.sdev-glass-badge--on-light {
+  --sdev-fg: #0f172a;
+  --sdev-bg: rgba(15, 23, 42, 0.04);
+  --sdev-border: rgba(15, 23, 42, 0.14);
+  --sdev-label: rgba(15, 23, 42, 0.62);
+  --sdev-arrow: #2563eb;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.75),
+    0 6px 18px -6px rgba(15, 23, 42, 0.22);
+}
+
+.sdev-glass-badge--on-light:hover {
+  background: rgba(37, 99, 235, 0.08);
+  border-color: rgba(37, 99, 235, 0.35);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 8px 22px -6px rgba(37, 99, 235, 0.28);
+}
+
+.sdev-glass-badge--on-light .sdev-glass-badge__logo {
+  filter: none;
+}
+
+@media (max-width: 820px) {
+  .sdev-glass-badge {
+    min-height: 44px;
+    padding: 8px 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sdev-glass-badge {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+}
+
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<p class="kicker">Google Ad Grants · Погодження</p>
+<h1>Рекламні кампанії для БО «ПОРУЧ З КОЖНИМ»</h1>
+<p class="lead">Усі тексти, ключові слова, гео та бюджети зібрані в одному документі. Позначте пункти, які погоджуєте, напишіть правки в коментарі та надішліть підтвердження.</p>
+<div class="meta"><span>Акаунт 194-653-7611</span><span>3 кампанії</span><span>$328 / день</span><span>Запуск у паузі</span><span>Дата: 2 грудня 2026</span></div>
+</div></header>
+<nav class="toc"><div class="wrap">
+<a href="#status">Статус</a><a href="#summary">Коротко</a><a href="#structure">Структура</a><a href="#campaigns">Кампанії</a><a href="#conversions">Конверсії</a><a href="#rules">Правила</a><a href="#approve">Погодження</a>
+</div></nav>
+<main class="wrap">
+
+<section class="block" id="status">
+<h2>Статус робіт</h2>
+<p class="sub">Що з погодженого плану вже зроблено, що триває, а що чекає на дату або рішення. Оновлено 2 грудня 2026.</p>
+<div class="pstats"><span><b>11</b> виконано</span><span><b>2</b> у процесі</span><span><b>2</b> попереду</span><span>Готовність <b>73%</b></span></div>
+<div class="pbar" role="img" aria-label="Виконано 11 з 15 пунктів"><i style="width:73%"></i></div>
+<div class="pgroup"><h4>Зроблено</h4><ul class="progress"><li class="pitem done"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.2 12.4l2.4 2.4 5.2-5.3"/></svg></span><span class="txt"><strong>Аудит сайту та платежів</strong><span>Перевірено сторінки, документи, витяг з ЄДР і способи оплати. Недоступні методи прибрано.</span></span><em>2 грудня</em></li><li class="pitem done"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.2 12.4l2.4 2.4 5.2-5.3"/></svg></span><span class="txt"><strong>Google tag у head кожної сторінки</strong><span>AW-16995038724 разом із Consent Mode v2: до згоди дані не збираються, після згоди передаються.</span></span><em>2 грудня</em></li><li class="pitem done"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.2 12.4l2.4 2.4 5.2-5.3"/></svg></span><span class="txt"><strong>Зв&#x27;язок GA4 з Google Ads</strong><span>Ресурс 565442650 підключено до акаунта 194-653-7611, імпорт конверсій працює.</span></span><em>2 грудня</em></li><li class="pitem done"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.2 12.4l2.4 2.4 5.2-5.3"/></svg></span><span class="txt"><strong>Конверсії donate і contact_click</strong><span>Створені через імпорт GA4, обидві основні. До перших конверсій статус - очікування.</span></span><em>2 грудня</em></li><li class="pitem done"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.2 12.4l2.4 2.4 5.2-5.3"/></svg></span><span class="txt"><strong>Тексти оголошень UA / EN / DE</strong><span>60 заголовків і 24 описи. Усі в межах 30 і 90 символів, посадкові сторінки віддають 200.</span></span><em>2 грудня</em></li><li class="pitem done"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.2 12.4l2.4 2.4 5.2-5.3"/></svg></span><span class="txt"><strong>Структура акаунта</strong><span>3 кампанії, 12 груп оголошень, 51 ключове слово, 25 мінус-слів.</span></span><em>2 грудня</em></li><li class="pitem done"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.2 12.4l2.4 2.4 5.2-5.3"/></svg></span><span class="txt"><strong>Оголошення й розширення</strong><span>12 адаптивних оголошень (по 5 заголовків і 2 описи), 12 sitelinks.</span></span><em>2 грудня</em></li><li class="pitem done"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.2 12.4l2.4 2.4 5.2-5.3"/></svg></span><span class="txt"><strong>Бюджети, гео та мови</strong><span>131 + 115 + 82 = 328 доларів на день. Лише Пошук Google, без мережі партнерів.</span></span><em>2 грудня</em></li><li class="pitem done"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.2 12.4l2.4 2.4 5.2-5.3"/></svg></span><span class="txt"><strong>Кампанії увімкнено</strong><span>Три кампанії запущені 2 грудня.</span></span><em>2 грудня, 17:15</em></li><li class="pitem done"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.2 12.4l2.4 2.4 5.2-5.3"/></svg></span><span class="txt"><strong>Оголошення схвалені Google</strong><span>Усі 12 оголошень пройшли перевірку й придатні до показу.</span></span><em>3 грудня</em></li><li class="pitem done"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.2 12.4l2.4 2.4 5.2-5.3"/></svg></span><span class="txt"><strong>Обмеження показу знято</strong><span>Google обмежував показ через незавершене відстеження конверсій. Стратегію змінено на «Максимум кліків», обмеження зникло.</span></span><em>3 грудня</em></li></ul></div>
+<div class="pgroup"><h4>У процесі</h4><ul class="progress"><li class="pitem doing"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.2v5l3.2 2"/></svg></span><span class="txt"><strong>Перші покази й кліки</strong><span>Кампанії придатні, Google завершує навчання стратегії. Показів поки 0, витрати 0,00 долара.</span></span><em>3 грудня</em></li><li class="pitem doing"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.2v5l3.2 2"/></svg></span><span class="txt"><strong>Фіксація конверсій</strong><span>Статус зміниться з «очікування конверсій» після перших кліків на донат.</span></span><em>очікуємо</em></li></ul></div>
+<div class="pgroup"><h4>Попереду</h4><ul class="progress"><li class="pitem wait"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/></svg></span><span class="txt"><strong>Двотижневий зріз</strong><span>CTR трьох кампаній, конверсії, звіт пошукових запитів і нові мінус-слова.</span></span><em>16 грудня</em></li><li class="pitem wait"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/></svg></span><span class="txt"><strong>Рішення про підтверджені донати</strong><span>Інтеграція LiqPay і WayForPay за 400 доларів - вирішуємо за даними зрізу.</span></span><em>16 грудня</em></li></ul></div>
+</section>
+
+
+<section class="block" id="summary">
+<h2>Коротко</h2>
+<p class="sub">Що саме запускаємо і як розподіляємо грант.</p>
+<div class="callout"><strong>Бюджет:</strong> $131 UA + $115 EN + $82 DE = $328 на день, близько $9 840 на місяць у межах гранту $10 000. Кампанії створені й увімкнені 2 грудня; витрати поки 0,00 долара.</div>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Кампанія</th><th>Мова</th><th>Гео</th><th>Бюджет</th><th>Частка</th></tr></thead>
+<tbody>
+<tr><td data-label="Кампанія"><strong>UA | Search | Ad Grants</strong></td><td data-label="Мова">Українська</td><td data-label="Гео">Україна + діаспора</td><td data-label="Бюджет">$131 / день</td><td data-label="Частка">40%</td></tr>
+<tr><td data-label="Кампанія"><strong>EN | Search | Ad Grants</strong></td><td data-label="Мова">English</td><td data-label="Гео">US, CA, GB, AU, IE, NZ</td><td data-label="Бюджет">$115 / день</td><td data-label="Частка">35%</td></tr>
+<tr><td data-label="Кампанія"><strong>DE | Search | Ad Grants</strong></td><td data-label="Мова">Deutsch</td><td data-label="Гео">DE, AT, CH</td><td data-label="Бюджет">$82 / день</td><td data-label="Частка">25%</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="block" id="structure">
+<h2>Структура акаунта</h2>
+<p class="sub">Три кампанії, по чотири групи оголошень. Одна мова - одна кампанія, щоб бюджет і звіти не змішувалися.</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Кампанія</th><th>Групи оголошень</th><th>Ключів</th><th>Оголошень</th></tr></thead>
+<tbody>
+<tr><td data-label="Кампанія">UA</td><td data-label="Групи оголошень">Житло для ВПО · Реабілітація · Відновлення · Підтримка фонду</td><td data-label="Ключів">19</td><td data-label="Оголошень">4 RSA</td></tr>
+<tr><td data-label="Кампанія">EN</td><td data-label="Групи оголошень">Housing · Rehabilitation · Rebuild Ukraine · Donate</td><td data-label="Ключів">17</td><td data-label="Оголошень">4 RSA</td></tr>
+<tr><td data-label="Кампанія">DE</td><td data-label="Групи оголошень">Unterkunft · Rehabilitation · Wiederaufbau · Spenden</td><td data-label="Ключів">15</td><td data-label="Оголошень">4 RSA</td></tr>
+</tbody></table></div>
+<div class="callout">Ставки автоматичні, у межах ліміту Ad Grants $2 за клік. Після перших конверсій переходимо на оптимізацію під донати (Maximize conversions).</div>
+</section>
+
+<section class="block" id="campaigns">
+<h2>Кампанії, ключі й тексти</h2>
+<p class="sub">Розгорніть групу, щоб побачити ключові слова, заголовки та описи. Ліміти Google: заголовок - 30 символів, опис - 90.</p>
+
+  <section class="campaign" id="camp-ua">
+    <div class="camp-head">
+      <div><span class="badge">UA</span><h3>UA | Search | Ad Grants</h3></div>
+      <div class="camp-facts">
+        <div><span>Бюджет</span><strong>$131 / день</strong></div>
+        <div><span>Частка</span><strong>40%</strong></div>
+        <div><span>Мова</span><strong>Українська</strong></div>
+      </div>
+    </div>
+    <p class="geo"><span>Гео:</span> Україна + діаспора: Польща, Чехія, Німеччина, Канада, США, Велика Британія</p>
+    <p class="landing"><span>Основна посадкова:</span> <a href="https://pzk.foundation/uk/support/" target="_blank" rel="noopener">https://pzk.foundation/uk/support/</a></p>
+    <div class="ads">
+  <details class="adgroup">
+    <summary><strong>Житло для ВПО</strong><span class="summary-meta">5 заголовків · 2 описи · 5 ключів</span></summary>
+    <p class="landing"><span>Посадкова:</span> <a href="https://pzk.foundation/uk/projects/temporary-housing/" target="_blank" rel="noopener">https://pzk.foundation/uk/projects/temporary-housing/</a></p>
+    <div class="kw"><span class="label">Ключові слова (phrase/exact):</span> <span class="chip">житло для переселенців</span><span class="chip">допомога переселенцям</span><span class="chip">прихисток для впо</span><span class="chip">житло для впо</span><span class="chip">безкоштовне житло для переселенців</span></div>
+    <div class="copy-grid">
+      <div><h4>Заголовки</h4><ul class="copy-list"><li><span>Житло для переселенців</span><em>22/30</em></li><li><span>Допомога родинам ВПО</span><em>20/30</em></li><li><span>Прихисток для ВПО</span><em>17/30</em></li><li><span>Підтримайте родини</span><em>18/30</em></li><li><span>БО «Поруч з кожним»</span><em>19/30</em></li></ul></div>
+      <div><h4>Описи</h4><ul class="copy-list"><li><span>Тимчасове житло й харчування для родин, постраждалих від війни.</span><em>63/90</em></li><li><span>Прозора звітність з 2019 року. Документи відкриті.</span><em>50/90</em></li></ul></div>
+    </div>
+  </details>
+  <details class="adgroup">
+    <summary><strong>Реабілітація</strong><span class="summary-meta">5 заголовків · 2 описи · 5 ключів</span></summary>
+    <p class="landing"><span>Посадкова:</span> <a href="https://pzk.foundation/uk/projects/rehabilitation/" target="_blank" rel="noopener">https://pzk.foundation/uk/projects/rehabilitation/</a></p>
+    <div class="kw"><span class="label">Ключові слова (phrase/exact):</span> <span class="chip">реабілітація постраждалих</span><span class="chip">реабілітація після поранення</span><span class="chip">допомога пораненим</span><span class="chip">реабілітація військових</span><span class="chip">фізична реабілітація</span></div>
+    <div class="copy-grid">
+      <div><h4>Заголовки</h4><ul class="copy-list"><li><span>Реабілітація постраждалих</span><em>25/30</em></li><li><span>Допомога після поранень</span><em>23/30</em></li><li><span>Реабілітація військових</span><em>23/30</em></li><li><span>Підтримайте відновлення</span><em>23/30</em></li><li><span>БО «Поруч з кожним»</span><em>19/30</em></li></ul></div>
+      <div><h4>Описи</h4><ul class="copy-list"><li><span>Фізична реабілітація для людей, постраждалих від війни.</span><em>55/90</em></li><li><span>Ваша пожертва повертає людям рух і незалежність.</span><em>48/90</em></li></ul></div>
+    </div>
+  </details>
+  <details class="adgroup">
+    <summary><strong>Відновлення</strong><span class="summary-meta">5 заголовків · 2 описи · 4 ключів</span></summary>
+    <p class="landing"><span>Посадкова:</span> <a href="https://pzk.foundation/uk/projects/rebuilding-ukraine/" target="_blank" rel="noopener">https://pzk.foundation/uk/projects/rebuilding-ukraine/</a></p>
+    <div class="kw"><span class="label">Ключові слова (phrase/exact):</span> <span class="chip">відновлення України</span><span class="chip">відбудова громад</span><span class="chip">допомога громадам</span><span class="chip">відновлення житла</span></div>
+    <div class="copy-grid">
+      <div><h4>Заголовки</h4><ul class="copy-list"><li><span>Відновлення України</span><em>19/30</em></li><li><span>Відбудова громад</span><em>16/30</em></li><li><span>Допомога громадам</span><em>17/30</em></li><li><span>Відновлення житла</span><em>17/30</em></li><li><span>Підтримайте відбудову</span><em>21/30</em></li></ul></div>
+      <div><h4>Описи</h4><ul class="copy-list"><li><span>Відновлюємо житло та інфраструктуру для постраждалих громад.</span><em>60/90</em></li><li><span>Долучайтеся до відбудови. Кожна пожертва має значення.</span><em>54/90</em></li></ul></div>
+    </div>
+  </details>
+  <details class="adgroup">
+    <summary><strong>Підтримка фонду</strong><span class="summary-meta">5 заголовків · 2 описи · 5 ключів</span></summary>
+    <p class="landing"><span>Посадкова:</span> <a href="https://pzk.foundation/uk/support/" target="_blank" rel="noopener">https://pzk.foundation/uk/support/</a></p>
+    <div class="kw"><span class="label">Ключові слова (phrase/exact):</span> <span class="chip">благодійний фонд допомога</span><span class="chip">пожертвувати фонду</span><span class="chip">допомогти українцям</span><span class="chip">благодійна допомога</span><span class="chip">зробити пожертву</span></div>
+    <div class="copy-grid">
+      <div><h4>Заголовки</h4><ul class="copy-list"><li><span>Пожертвувати фонду</span><em>18/30</em></li><li><span>Допомогти українцям</span><em>19/30</em></li><li><span>Благодійна допомога</span><em>19/30</em></li><li><span>Прозора благодійність</span><em>21/30</em></li><li><span>Поруч з кожним</span><em>14/30</em></li></ul></div>
+      <div><h4>Описи</h4><ul class="copy-list"><li><span>LiqPay, WayForPay або monobank. Кошти йдуть на програми.</span><em>56/90</em></li><li><span>Звіти та документи відкриті. Підтримайте родини зараз.</span><em>54/90</em></li></ul></div>
+    </div>
+  </details></div>
+    <div class="extras">
+      <div><h4>Мінус-слова</h4><div class="chips"><span class="chip neg">робота</span><span class="chip neg">вакансії</span><span class="chip neg">безкоштовно</span><span class="chip neg">скачати</span><span class="chip neg">віза</span><span class="chip neg">новини</span><span class="chip neg">як подати заявку</span><span class="chip neg">державна допомога</span><span class="chip neg">субсидія</span><span class="chip neg">кредит</span></div></div>
+      <div><h4>Sitelinks</h4><ul class="links"><li><a href="https://pzk.foundation/uk/about/" target="_blank" rel="noopener">Про фонд</a></li><li><a href="https://pzk.foundation/uk/projects/" target="_blank" rel="noopener">Проєкти</a></li><li><a href="https://pzk.foundation/uk/reports/" target="_blank" rel="noopener">Звіти</a></li><li><a href="https://pzk.foundation/uk/contacts/" target="_blank" rel="noopener">Контакти</a></li></ul></div>
+      <div><h4>Callouts</h4><div class="chips"><span class="chip">З 2019 року</span><span class="chip">Кошти на програми</span><span class="chip">Відкриті звіти</span><span class="chip">ЄДРПОУ 43412619</span></div></div>
+    </div>
+  </section>
+  <section class="campaign" id="camp-en">
+    <div class="camp-head">
+      <div><span class="badge">EN</span><h3>EN | Search | Ad Grants</h3></div>
+      <div class="camp-facts">
+        <div><span>Бюджет</span><strong>$115 / день</strong></div>
+        <div><span>Частка</span><strong>35%</strong></div>
+        <div><span>Мова</span><strong>English</strong></div>
+      </div>
+    </div>
+    <p class="geo"><span>Гео:</span> US, Canada, United Kingdom, Australia, Ireland, New Zealand</p>
+    <p class="landing"><span>Основна посадкова:</span> <a href="https://pzk.foundation/en/support/" target="_blank" rel="noopener">https://pzk.foundation/en/support/</a></p>
+    <div class="ads">
+  <details class="adgroup">
+    <summary><strong>Housing for displaced Ukrainians</strong><span class="summary-meta">5 заголовків · 2 описи · 5 ключів</span></summary>
+    <p class="landing"><span>Посадкова:</span> <a href="https://pzk.foundation/en/projects/temporary-housing/" target="_blank" rel="noopener">https://pzk.foundation/en/projects/temporary-housing/</a></p>
+    <div class="kw"><span class="label">Ключові слова (phrase/exact):</span> <span class="chip">housing for displaced ukrainians</span><span class="chip">help ukrainian refugees</span><span class="chip">shelter for ukrainian families</span><span class="chip">housing for idps ukraine</span><span class="chip">support ukrainian refugees</span></div>
+    <div class="copy-grid">
+      <div><h4>Заголовки</h4><ul class="copy-list"><li><span>Housing for Ukrainians</span><em>22/30</em></li><li><span>Help Displaced Families</span><em>23/30</em></li><li><span>Shelter for Ukrainian IDPs</span><em>26/30</em></li><li><span>Support Ukrainian Families</span><em>26/30</em></li><li><span>Beside Everyone</span><em>15/30</em></li></ul></div>
+      <div><h4>Описи</h4><ul class="copy-list"><li><span>Temporary housing and meals for families affected by the war.</span><em>61/90</em></li><li><span>Transparent charity since 2019. Public reports. Donate today.</span><em>61/90</em></li></ul></div>
+    </div>
+  </details>
+  <details class="adgroup">
+    <summary><strong>Rehabilitation</strong><span class="summary-meta">5 заголовків · 2 описи · 4 ключів</span></summary>
+    <p class="landing"><span>Посадкова:</span> <a href="https://pzk.foundation/en/projects/rehabilitation/" target="_blank" rel="noopener">https://pzk.foundation/en/projects/rehabilitation/</a></p>
+    <div class="kw"><span class="label">Ключові слова (phrase/exact):</span> <span class="chip">rehabilitation ukrainian soldiers</span><span class="chip">help wounded ukrainians</span><span class="chip">rehabilitation after injury</span><span class="chip">medical rehabilitation ukraine</span></div>
+    <div class="copy-grid">
+      <div><h4>Заголовки</h4><ul class="copy-list"><li><span>Rehabilitation for Ukrainians</span><em>29/30</em></li><li><span>Help Wounded Ukrainians</span><em>23/30</em></li><li><span>Rehabilitation After Injury</span><em>27/30</em></li><li><span>Support Their Recovery</span><em>22/30</em></li><li><span>Beside Everyone</span><em>15/30</em></li></ul></div>
+      <div><h4>Описи</h4><ul class="copy-list"><li><span>Physical rehabilitation for people affected by the war in Ukraine.</span><em>66/90</em></li><li><span>Your donation helps people regain movement and independence.</span><em>60/90</em></li></ul></div>
+    </div>
+  </details>
+  <details class="adgroup">
+    <summary><strong>Rebuild Ukraine</strong><span class="summary-meta">5 заголовків · 2 описи · 4 ключів</span></summary>
+    <p class="landing"><span>Посадкова:</span> <a href="https://pzk.foundation/en/projects/rebuilding-ukraine/" target="_blank" rel="noopener">https://pzk.foundation/en/projects/rebuilding-ukraine/</a></p>
+    <div class="kw"><span class="label">Ключові слова (phrase/exact):</span> <span class="chip">rebuild ukraine</span><span class="chip">rebuilding ukrainian communities</span><span class="chip">donate to rebuild ukraine</span><span class="chip">ukraine reconstruction charity</span></div>
+    <div class="copy-grid">
+      <div><h4>Заголовки</h4><ul class="copy-list"><li><span>Rebuild Ukraine</span><em>15/30</em></li><li><span>Rebuilding Communities</span><em>22/30</em></li><li><span>Help Rebuild Ukrainian Homes</span><em>28/30</em></li><li><span>Support Reconstruction</span><em>22/30</em></li><li><span>Donate to Rebuild</span><em>17/30</em></li></ul></div>
+      <div><h4>Описи</h4><ul class="copy-list"><li><span>We restore housing and infrastructure for affected communities.</span><em>63/90</em></li><li><span>Join the rebuild. Every donation makes a difference.</span><em>52/90</em></li></ul></div>
+    </div>
+  </details>
+  <details class="adgroup">
+    <summary><strong>Donate</strong><span class="summary-meta">5 заголовків · 2 описи · 4 ключів</span></summary>
+    <p class="landing"><span>Посадкова:</span> <a href="https://pzk.foundation/en/support/" target="_blank" rel="noopener">https://pzk.foundation/en/support/</a></p>
+    <div class="kw"><span class="label">Ключові слова (phrase/exact):</span> <span class="chip">donate to ukraine charity</span><span class="chip">ukrainian charity donation</span><span class="chip">help ukrainians donate</span><span class="chip">charitable foundation ukraine</span></div>
+    <div class="copy-grid">
+      <div><h4>Заголовки</h4><ul class="copy-list"><li><span>Donate to Ukraine</span><em>17/30</em></li><li><span>Support Ukrainians</span><em>18/30</em></li><li><span>Ukrainian Charity</span><em>17/30</em></li><li><span>Transparent Charity</span><em>19/30</em></li><li><span>Beside Everyone</span><em>15/30</em></li></ul></div>
+      <div><h4>Описи</h4><ul class="copy-list"><li><span>LiqPay, WayForPay or monobank. Funds go to programmes.</span><em>54/90</em></li><li><span>Open reports and documents. Support families today.</span><em>51/90</em></li></ul></div>
+    </div>
+  </details></div>
+    <div class="extras">
+      <div><h4>Мінус-слова</h4><div class="chips"><span class="chip neg">jobs</span><span class="chip neg">careers</span><span class="chip neg">visa</span><span class="chip neg">news</span><span class="chip neg">free download</span><span class="chip neg">government</span><span class="chip neg">application form</span><span class="chip neg">loans</span></div></div>
+      <div><h4>Sitelinks</h4><ul class="links"><li><a href="https://pzk.foundation/en/about/" target="_blank" rel="noopener">About us</a></li><li><a href="https://pzk.foundation/en/projects/" target="_blank" rel="noopener">Projects</a></li><li><a href="https://pzk.foundation/en/reports/" target="_blank" rel="noopener">Reports</a></li><li><a href="https://pzk.foundation/en/contacts/" target="_blank" rel="noopener">Contact</a></li></ul></div>
+      <div><h4>Callouts</h4><div class="chips"><span class="chip">Since 2019</span><span class="chip">Funds to programmes</span><span class="chip">Public reports</span><span class="chip">EDRPOU 43412619</span></div></div>
+    </div>
+  </section>
+  <section class="campaign" id="camp-de">
+    <div class="camp-head">
+      <div><span class="badge">DE</span><h3>DE | Search | Ad Grants</h3></div>
+      <div class="camp-facts">
+        <div><span>Бюджет</span><strong>$82 / день</strong></div>
+        <div><span>Частка</span><strong>25%</strong></div>
+        <div><span>Мова</span><strong>Deutsch</strong></div>
+      </div>
+    </div>
+    <p class="geo"><span>Гео:</span> Deutschland, Österreich, Schweiz</p>
+    <p class="landing"><span>Основна посадкова:</span> <a href="https://pzk.foundation/de/support/" target="_blank" rel="noopener">https://pzk.foundation/de/support/</a></p>
+    <div class="ads">
+  <details class="adgroup">
+    <summary><strong>Unterkunft für Geflüchtete</strong><span class="summary-meta">5 заголовків · 2 описи · 4 ключів</span></summary>
+    <p class="landing"><span>Посадкова:</span> <a href="https://pzk.foundation/de/projects/temporary-housing/" target="_blank" rel="noopener">https://pzk.foundation/de/projects/temporary-housing/</a></p>
+    <div class="kw"><span class="label">Ключові слова (phrase/exact):</span> <span class="chip">unterkunft für geflüchtete</span><span class="chip">wohnraum für ukrainer</span><span class="chip">hilfe für ukrainische familien</span><span class="chip">unterkunft ukraine</span></div>
+    <div class="copy-grid">
+      <div><h4>Заголовки</h4><ul class="copy-list"><li><span>Unterkunft für Geflüchtete</span><em>26/30</em></li><li><span>Hilfe für ukrainische Familien</span><em>30/30</em></li><li><span>Wohnraum für Ukrainer</span><em>21/30</em></li><li><span>Unterstützen Sie Familien</span><em>25/30</em></li><li><span>Neben Jedem</span><em>11/30</em></li></ul></div>
+      <div><h4>Описи</h4><ul class="copy-list"><li><span>Vorübergehende Unterkunft und Verpflegung für Familien aus der Ukraine.</span><em>71/90</em></li><li><span>Transparente Hilfe seit 2019. Offene Berichte. Jetzt spenden.</span><em>61/90</em></li></ul></div>
+    </div>
+  </details>
+  <details class="adgroup">
+    <summary><strong>Rehabilitation</strong><span class="summary-meta">5 заголовків · 2 описи · 4 ключів</span></summary>
+    <p class="landing"><span>Посадкова:</span> <a href="https://pzk.foundation/de/projects/rehabilitation/" target="_blank" rel="noopener">https://pzk.foundation/de/projects/rehabilitation/</a></p>
+    <div class="kw"><span class="label">Ключові слова (phrase/exact):</span> <span class="chip">rehabilitation ukrainische soldaten</span><span class="chip">hilfe für verletzte</span><span class="chip">rehabilitation nach verletzung</span><span class="chip">medizinische rehabilitation ukraine</span></div>
+    <div class="copy-grid">
+      <div><h4>Заголовки</h4><ul class="copy-list"><li><span>Rehabilitation für Ukrainer</span><em>27/30</em></li><li><span>Hilfe für Verletzte</span><em>19/30</em></li><li><span>Rehabilitation nach Verletzung</span><em>30/30</em></li><li><span>Unterstützen Sie die Genesung</span><em>29/30</em></li><li><span>Neben Jedem</span><em>11/30</em></li></ul></div>
+      <div><h4>Описи</h4><ul class="copy-list"><li><span>Medizinische Rehabilitation für Menschen, die vom Krieg betroffen sind.</span><em>71/90</em></li><li><span>Ihre Spende hilft Menschen, Bewegung und Selbstständigkeit zurückzugewinnen.</span><em>76/90</em></li></ul></div>
+    </div>
+  </details>
+  <details class="adgroup">
+    <summary><strong>Wiederaufbau</strong><span class="summary-meta">5 заголовків · 2 описи · 3 ключів</span></summary>
+    <p class="landing"><span>Посадкова:</span> <a href="https://pzk.foundation/de/projects/rebuilding-ukraine/" target="_blank" rel="noopener">https://pzk.foundation/de/projects/rebuilding-ukraine/</a></p>
+    <div class="kw"><span class="label">Ключові слова (phrase/exact):</span> <span class="chip">wiederaufbau ukraine</span><span class="chip">ukraine wiederaufbau spenden</span><span class="chip">hilfe für gemeinden ukraine</span></div>
+    <div class="copy-grid">
+      <div><h4>Заголовки</h4><ul class="copy-list"><li><span>Wiederaufbau der Ukraine</span><em>24/30</em></li><li><span>Gemeinden wiederaufbauen</span><em>24/30</em></li><li><span>Hilfe beim Wiederaufbau</span><em>23/30</em></li><li><span>Wohnraum wiederherstellen</span><em>25/30</em></li><li><span>Jetzt Wiederaufbau fördern</span><em>26/30</em></li></ul></div>
+      <div><h4>Описи</h4><ul class="copy-list"><li><span>Wir stellen Wohnraum und Infrastruktur für betroffene Gemeinden wieder her.</span><em>75/90</em></li><li><span>Machen Sie mit. Jede Spende zählt für den Wiederaufbau.</span><em>55/90</em></li></ul></div>
+    </div>
+  </details>
+  <details class="adgroup">
+    <summary><strong>Spenden</strong><span class="summary-meta">5 заголовків · 2 описи · 4 ключів</span></summary>
+    <p class="landing"><span>Посадкова:</span> <a href="https://pzk.foundation/de/support/" target="_blank" rel="noopener">https://pzk.foundation/de/support/</a></p>
+    <div class="kw"><span class="label">Ключові слова (phrase/exact):</span> <span class="chip">spenden ukraine</span><span class="chip">ukraine hilfe spenden</span><span class="chip">charity ukraine</span><span class="chip">spendenorganisation ukraine</span></div>
+    <div class="copy-grid">
+      <div><h4>Заголовки</h4><ul class="copy-list"><li><span>Spenden für die Ukraine</span><em>23/30</em></li><li><span>Ukraine-Hilfe unterstützen</span><em>26/30</em></li><li><span>Neben Jedem unterstützen</span><em>24/30</em></li><li><span>Transparente Hilfe</span><em>18/30</em></li><li><span>Jetzt helfen</span><em>12/30</em></li></ul></div>
+      <div><h4>Описи</h4><ul class="copy-list"><li><span>LiqPay, WayForPay oder monobank. Gelder für Programme.</span><em>54/90</em></li><li><span>Offene Berichte und Dokumente. Unterstützen Sie Familien jetzt.</span><em>63/90</em></li></ul></div>
+    </div>
+  </details></div>
+    <div class="extras">
+      <div><h4>Мінус-слова</h4><div class="chips"><span class="chip neg">jobs</span><span class="chip neg">stellenangebote</span><span class="chip neg">visum</span><span class="chip neg">nachrichten</span><span class="chip neg">kostenlos downloaden</span><span class="chip neg">antrag</span><span class="chip neg">kredit</span></div></div>
+      <div><h4>Sitelinks</h4><ul class="links"><li><a href="https://pzk.foundation/de/about/" target="_blank" rel="noopener">Über uns</a></li><li><a href="https://pzk.foundation/de/projects/" target="_blank" rel="noopener">Projekte</a></li><li><a href="https://pzk.foundation/de/reports/" target="_blank" rel="noopener">Berichte</a></li><li><a href="https://pzk.foundation/de/contacts/" target="_blank" rel="noopener">Kontakt</a></li></ul></div>
+      <div><h4>Callouts</h4><div class="chips"><span class="chip">Seit 2019</span><span class="chip">Gelder für Programme</span><span class="chip">Offene Berichte</span><span class="chip">EDRPOU 43412619</span></div></div>
+    </div>
+  </section>
+</section>
+
+<section class="block" id="conversions">
+<h2>Конверсії та відстеження</h2>
+<p class="sub">Що вже працює і що буде додано.</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Подія</th><th>Статус</th><th>Що це дає</th></tr></thead>
+<tbody>
+<tr><td data-label="Подія">Google tag AW-16995038724</td><td data-label="Статус"><strong>Працює</strong></td><td data-label="Що це дає">Тег у HTML кожної сторінки, Consent Mode v2</td></tr>
+<tr><td data-label="Подія">GA4 G-BT5YB35M0W + зв'язок з Ads</td><td data-label="Статус"><strong>Працює</strong></td><td data-label="Що це дає">Дані надходять, імпорт конверсій після появи подій</td></tr>
+<tr><td data-label="Подія">donate click</td><td data-label="Статус"><strong>Підключено</strong></td><td data-label="Що це дає">Імпорт із GA4, категорія «Покупки», очікує перших конверсій</td></tr>
+<tr><td data-label="Подія">contact click</td><td data-label="Статус"><strong>Підключено</strong></td><td data-label="Що це дає">Імпорт із GA4, категорія «Контакти», очікує перших конверсій</td></tr>
+<tr><td data-label="Подія">Підтверджений донат</td><td data-label="Статус">Окремо, $400</td><td data-label="Що це дає">Серверний колбек LiqPay + WayForPay; monobank-банка без API</td></tr>
+</tbody></table></div>
+<div class="callout warn">Підтверджені донати - це окрема інтеграція, не входить у $200/міс. Для LiqPay і WayForPay потрібні ключі мерчанта й тестові платежі. monobank-банка не має публічного API, тому підтвердити зарахування неможливо - тільки перехід.</div>
+</section>
+
+<section class="block" id="rules">
+<h2>Правила Ad Grants, які тримаємо</h2>
+<ul>
+<li>Структура з запасом: 4 групи на кампанію (мінімум 2), 1 активний RSA у кожній групі (вимога з 2022 року), 4 sitelinks (мінімум 2).</li>
+<li>CTR акаунта не нижче 5% - слабкі ключі й оголошення прибираємо одразу.</li>
+<li>Ліміт $2 за клік, лише текстові оголошення в Пошуку; без Display, Video і Performance Max.</li>
+<li>Без однослівних і надто загальних ключів, брендів інших організацій і сторінок-мостів.</li>
+<li>Гео й мова відповідають місії; ніякого «весь світ» однією кампанією.</li>
+<li>Акаунт активний, конверсії увімкнені, звітність щомісяця.</li>
+</ul>
+</section>
+
+<section class="block" id="approve">
+<h2>Погодження</h2>
+<p class="sub">Позначте те, що погоджуєте. Якщо щось треба змінити - напишіть у коментарі, і я оновлю до запуску.</p>
+<div class="checklist"><label class="check"><input type="checkbox" data-item="budget"><span><strong>Розподіл бюджету 40 / 35 / 25 та денні бюджети $131 / $115 / $82</strong></span></label><label class="check"><input type="checkbox" data-item="geo"><span><strong>Гео та мови трьох кампаній</strong></span></label><label class="check"><input type="checkbox" data-item="names"><span><strong>Назви кампаній і груп оголошень</strong></span></label><label class="check"><input type="checkbox" data-item="keywords"><span><strong>Ключові слова та мінус-слова</strong></span></label><label class="check"><input type="checkbox" data-item="ua"><span><strong>Тексти оголошень українською</strong></span></label><label class="check"><input type="checkbox" data-item="en"><span><strong>Тексти оголошень англійською</strong></span></label><label class="check"><input type="checkbox" data-item="de"><span><strong>Тексти оголошень німецькою</strong></span></label><label class="check"><input type="checkbox" data-item="ext"><span><strong>Sitelinks і callouts</strong></span></label><label class="check"><input type="checkbox" data-item="landing"><span><strong>Посадкові сторінки</strong></span></label><label class="check"><input type="checkbox" data-item="conv"><span><strong>Конверсії</strong>: donate click, contact click, телефон, email/IBAN</span></label><label class="check"><input type="checkbox" data-item="launch"><span><strong>Запуск у паузі, увімкнення після фінального «ок»</strong></span></label></div>
+<div class="decision">
+<h4>Підтверджені донати (+$400 разово)</h4>
+<p class="sub" style="margin:0 0 10px">Потрібна окрема інтеграція з LiqPay і WayForPay, щоб бачити суми, а не тільки переходи? monobank-банка без API, тому в неї це неможливо.</p>
+<label class="radio"><input type="radio" name="paid" value="Так, потрібна"> Так, потрібна інтеграція</label>
+<label class="radio"><input type="radio" name="paid" value="Ні, поки без неї"> Ні, поки без неї</label>
+</div>
+<label class="check" style="display:block"><span><strong>Коментарі та правки</strong></span><textarea id="note" placeholder="Наприклад: у DE замінити «Spendenorganisation» на «Hilfsorganisation»; бюджет EN підняти до 40%."></textarea></label>
+<div class="actions">
+<button class="dark" type="button" onclick="markAll()">Позначити все</button>
+<button class="primary" type="button" onclick="sendApproval()">Надіслати погодження</button>
+<button type="button" onclick="copyApproval()">Скопіювати текст</button>
+<button type="button" onclick="window.print()">Друк / PDF</button>
+</div>
+<p class="note">Кнопка «Надіслати» відкриє ваш поштовий клієнт із готовим листом на igorsimchuk05@gmail.com. Якщо пошта не налаштована - натисніть «Скопіювати текст» і надішліть його будь-яким зручним каналом.</p>
+</section>
+</main>
+<footer class="wrap"><div>Документ підготовлено для БО «ПОРУЧ З КОЖНИМ» · pzk.foundation · Google Ads 194-653-7611</div><!-- SDEV credit badge. Copy next to the footer and adjust the logo path only. -->
+<div class="sdev-credit">
+  <a class="sdev-glass-badge sdev-glass-badge--on-light" href="https://s-dev.tech" target="_blank" rel="noopener noreferrer nofollow"
+     title="SDEV Center - розробка цифрових екосистем та веб-рішень">
+    <img class="sdev-glass-badge__logo" src="sdev-logo.svg" alt="" width="15" height="15">
+    <span class="sdev-glass-badge__label">Розробка сайту -</span>
+    <span class="sdev-glass-badge__name">s-dev.tech</span>
+    <span class="sdev-glass-badge__arrow" aria-hidden="true">↗</span>
+  </a>
+</div>
+</footer>
+<script>
+const ITEMS = [["budget", "Розподіл бюджету 40 / 35 / 25 та денні бюджети $131 / $115 / $82"], ["geo", "Гео та мови трьох кампаній"], ["names", "Назви кампаній і груп оголошень"], ["keywords", "Ключові слова та мінус-слова"], ["ua", "Тексти оголошень українською"], ["en", "Тексти оголошень англійською"], ["de", "Тексти оголошень німецькою"], ["ext", "Sitelinks і callouts"], ["landing", "Посадкові сторінки"], ["conv", "Конверсії: donate click, contact click, телефон, email/IBAN"], ["launch", "Запуск у паузі, увімкнення після фінального «ок»"]];
+function markAll(){document.querySelectorAll('.checklist input[type=checkbox]').forEach(c=>c.checked=true);}
+function summary(){
+  const rows=[];
+  document.querySelectorAll('.checklist input[type=checkbox]').forEach(c=>{
+    const label=c.closest('.check').innerText.trim().replace(/\s+/g,' ');
+    rows.push((c.checked?'[x] ':'[ ] ')+label);
+  });
+  const note=document.getElementById('note').value.trim();
+  const paid=document.querySelector('input[name=paid]:checked');
+  return 'Погодження кампаній Google Ad Grants\n\n'+rows.join('\n')+'\n\nПідтверджені донати (+$400): '+(paid?paid.value:'не вибрано')+(note?'\n\nКоментарі:\n'+note:'');
+}
+function sendApproval(){
+  const body=encodeURIComponent(summary());
+  window.location.href='mailto:igorsimchuk05@gmail.com?subject='+encodeURIComponent('Погодження кампаній Google Ad Grants')+'&body='+body;
+}
+async function copyApproval(){
+  const text=summary();
+  try{await navigator.clipboard.writeText(text);alert('Текст скопійовано. Вставте його в лист або месенджер.');}
+  catch(e){const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();alert('Текст скопійовано.');}
+}
+</script>
+</body></html>
